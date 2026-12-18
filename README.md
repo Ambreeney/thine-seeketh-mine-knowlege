@@ -15,6 +15,7 @@ anyone can then check it against the fingerprint recorded here.
 | 2026-12-18 | protocol-D3-2026-12-18.md | `f47a27944647e089573cd27ca627193cf9ae2eb05a1a453b574e549d8a790da5` |
 | 2026-12-18 | glance-recall.txt | `67f3a22e5fbd9027cb2f88f24fa52c4387ee0768755bd47ca86e0c5ed92fce30` |
 | 2026-12-18 | protocol-D5-2026-12-18.md | `a569d08e1a14b8f4c4544fbd4549ebb59e5720cc8cd213d1926d70a010276df7` |
+| 2026-12-18 | protocol-D5b-design-2026-12-18.md | `46096713df382dfb4cd7c48373de05d01bf983e41e5abcdca2946f6b068caca1` |
 
 ## Notes
 
@@ -25,3 +26,4 @@ anyone can then check it against the fingerprint recorded here.
 - protocol-D3-2026-12-18.md fixes the A-Z index test (tools/d3_index.py, SHA-256 7215ee4a5d5b08b53cd56f63f5761f7ea7ed27e58b55156bff9d8f44ca3c9943) before it is run on the real order of the proverbs.
 - glance-recall.txt is a salted record of what was recalled from a brief glance at a search result; the file is held privately and will be revealed after the answer is sealed.
 - protocol-D5-2026-12-18.md fixes the tune-lyrics overlap test (tools/d5_lyrics.py, SHA-256 43b46982d100077d63a0656c901b3809e706f44363801feac41654fb4588b539) before the overlap is computed on the game texts.
+- protocol-D5b-design-2026-12-18.md is stage 1 of the D5 follow-up (topic-matched songs, blind word sets; tools/d5b.py, SHA-256 72b4cf0b1bf79568f978b0752a318bfb5fd39fd75e93b0f5c8e9d8b267a0889e). Stage 2 fixes the word sets before scoring.
