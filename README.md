@@ -12,6 +12,7 @@ anyone can then check it against the fingerprint recorded here.
 | 2026-12-18 | protocol-D2b-amend1-2026-12-18.md | `2b5a86f3ef32978621ff5e22fbeab20cf93a84c3c0718cc5beb3890cc8955926` |
 | 2026-12-18 | protocol-D2b-sets-2026-12-18.md | `0bbcedd0ee5a93f24b8bbd0911c85f3a0b569a4f1294445b3b082119d2c99605` |
 | 2026-12-18 | protocol-D4-2026-12-18.md | `0f8c45035cc4a413e0315ecc5b0280e0a0de26da3f4f6e1d458b80a4c26b6c6c` |
+| 2026-12-18 | protocol-D3-2026-12-18.md | `f47a27944647e089573cd27ca627193cf9ae2eb05a1a453b574e549d8a790da5` |
 
 ## Notes
 
@@ -19,3 +20,4 @@ anyone can then check it against the fingerprint recorded here.
 - protocol-D2b-amend1-2026-12-18.md amends protocol-D2b-design-2026-12-18.md (batched extra writers; readers run as a workflow).
 - protocol-D2b-sets-2026-12-18.md is stage 2 of D2b: it fixes the 103 reader sets before any reader runs.
 - protocol-D4-2026-12-18.md fixes the picture-letter fit test (tools/d4_fit.py, SHA-256 b40435cee8f38754530fad2489467fdde3305c66d6adb4c9155742f2f8680519) before it is run on the game data.
+- protocol-D3-2026-12-18.md fixes the A-Z index test (tools/d3_index.py, SHA-256 7215ee4a5d5b08b53cd56f63f5761f7ea7ed27e58b55156bff9d8f44ca3c9943) before it is run on the real order of the proverbs.
