@@ -18,6 +18,7 @@ anyone can then check it against the fingerprint recorded here.
 | 2026-12-18 | protocol-D5b-design-2026-12-18.md | `46096713df382dfb4cd7c48373de05d01bf983e41e5abcdca2946f6b068caca1` |
 | 2026-12-18 | protocol-D5b-sets-2026-12-18.md | `fe9154de8ad70a5dc57101bc4b5142a02a4fe050e31120d49aa0d959471c93ce` |
 | 2026-12-18 | protocol-D6-2026-12-18.md | `57d6b5a2f8d13d0e3f9dbf09ae2ea148aebe5ec185a6e4dda050038470083bf5` |
+| 2026-12-18 | protocol-PANEL-tops-2026-12-18.md | `8fc986fa0f53fec73512fc0bf036d3cc20b3c79ae543324c9ce7afb223456fd0` |
 
 ## Notes
 
@@ -31,3 +32,4 @@ anyone can then check it against the fingerprint recorded here.
 - protocol-D5b-design-2026-12-18.md is stage 1 of the D5 follow-up (topic-matched songs, blind word sets; tools/d5b.py, SHA-256 72b4cf0b1bf79568f978b0752a318bfb5fd39fd75e93b0f5c8e9d8b267a0889e). Stage 2 fixes the word sets before scoring.
 - protocol-D5b-sets-2026-12-18.md is stage 2 of D5b: it fixes the 43 blind song word sets (sets.json SHA-256 ece9c37e221bf3807a38df70750dc9b53a123b57d6058c196632d0b73c4a069e) before scoring.
 - protocol-D6-2026-12-18.md fixes the readings of a tape block name and how each is checked (tools/d6_blockname.py, SHA-256 5a916db2d9067290ca1135d4986fce8b997aad6a167ceca0ebb2723f96f74e6c) before any reading is computed.
+- protocol-PANEL-tops-2026-12-18.md fixes the scoring rules for a blind human panel (tools/panel_tops.py, SHA-256 ee14fa9c3bce22b1e18af7bf3b17a634fc282648f4472c14462cfbef20f5cac2) after two answers and before the remaining three.
