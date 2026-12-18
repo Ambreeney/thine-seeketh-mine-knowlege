@@ -7,3 +7,4 @@ anyone can then check it against the fingerprint recorded here.
 |---|---|---|
 | 2026-12-18 | snapshot-2026-12-18.tar | `e534373c3d71142340d0db2ecc3df3782394761fc3763fdc2b6f4fb9579913f7` |
 | 2026-12-18 | protocol-D1-2026-12-18.md | `cac302a85dd21d69d6499d9d7e596398bf24e5a3fe22ab3ad0c521d25d46f213` |
+| 2026-12-18 | protocol-D2-2026-12-18.md | `8cc5a39a15e64411b8677bab08a705cb0c2b0383d1c672ce36f0989e21a5d33f` |
