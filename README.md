@@ -13,6 +13,7 @@ anyone can then check it against the fingerprint recorded here.
 | 2026-12-18 | protocol-D2b-sets-2026-12-18.md | `0bbcedd0ee5a93f24b8bbd0911c85f3a0b569a4f1294445b3b082119d2c99605` |
 | 2026-12-18 | protocol-D4-2026-12-18.md | `0f8c45035cc4a413e0315ecc5b0280e0a0de26da3f4f6e1d458b80a4c26b6c6c` |
 | 2026-12-18 | protocol-D3-2026-12-18.md | `f47a27944647e089573cd27ca627193cf9ae2eb05a1a453b574e549d8a790da5` |
+| 2026-12-18 | glance-recall.txt | `67f3a22e5fbd9027cb2f88f24fa52c4387ee0768755bd47ca86e0c5ed92fce30` |
 
 ## Notes
 
@@ -21,3 +22,4 @@ anyone can then check it against the fingerprint recorded here.
 - protocol-D2b-sets-2026-12-18.md is stage 2 of D2b: it fixes the 103 reader sets before any reader runs.
 - protocol-D4-2026-12-18.md fixes the picture-letter fit test (tools/d4_fit.py, SHA-256 b40435cee8f38754530fad2489467fdde3305c66d6adb4c9155742f2f8680519) before it is run on the game data.
 - protocol-D3-2026-12-18.md fixes the A-Z index test (tools/d3_index.py, SHA-256 7215ee4a5d5b08b53cd56f63f5761f7ea7ed27e58b55156bff9d8f44ca3c9943) before it is run on the real order of the proverbs.
+- glance-recall.txt is a salted record of what was recalled from a brief glance at a search result; the file is held privately and will be revealed after the answer is sealed.
