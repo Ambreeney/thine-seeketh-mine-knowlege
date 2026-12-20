@@ -19,6 +19,7 @@ anyone can then check it against the fingerprint recorded here.
 | 2026-12-18 | protocol-D5b-sets-2026-12-18.md | `fe9154de8ad70a5dc57101bc4b5142a02a4fe050e31120d49aa0d959471c93ce` |
 | 2026-12-18 | protocol-D6-2026-12-18.md | `57d6b5a2f8d13d0e3f9dbf09ae2ea148aebe5ec185a6e4dda050038470083bf5` |
 | 2026-12-18 | protocol-PANEL-tops-2026-12-18.md | `8fc986fa0f53fec73512fc0bf036d3cc20b3c79ae543324c9ce7afb223456fd0` |
+| 2026-12-20 | unread-clipping-1988-09 | `ddab098df2502241a7e2e917b979ce24e57492c28c600f7701b4d59b70e1eb6f` |
 
 ## Notes
 
@@ -33,3 +34,4 @@ anyone can then check it against the fingerprint recorded here.
 - protocol-D5b-sets-2026-12-18.md is stage 2 of D5b: it fixes the 43 blind song word sets (sets.json SHA-256 ece9c37e221bf3807a38df70750dc9b53a123b57d6058c196632d0b73c4a069e) before scoring.
 - protocol-D6-2026-12-18.md fixes the readings of a tape block name and how each is checked (tools/d6_blockname.py, SHA-256 5a916db2d9067290ca1135d4986fce8b997aad6a167ceca0ebb2723f96f74e6c) before any reading is computed.
 - protocol-PANEL-tops-2026-12-18.md fixes the scoring rules for a blind human panel (tools/panel_tops.py, SHA-256 ee14fa9c3bce22b1e18af7bf3b17a634fc282648f4472c14462cfbef20f5cac2) after two answers and before the remaining three.
+- unread-clipping-1988-09 is a newspaper page from September 1988, held privately and unread; it will be opened only after the answer is sealed.
