@@ -20,6 +20,7 @@ anyone can then check it against the fingerprint recorded here.
 | 2026-12-18 | protocol-D6-2026-12-18.md | `57d6b5a2f8d13d0e3f9dbf09ae2ea148aebe5ec185a6e4dda050038470083bf5` |
 | 2026-12-18 | protocol-PANEL-tops-2026-12-18.md | `8fc986fa0f53fec73512fc0bf036d3cc20b3c79ae543324c9ce7afb223456fd0` |
 | 2026-12-20 | unread-clipping-1988-09 | `ddab098df2502241a7e2e917b979ce24e57492c28c600f7701b4d59b70e1eb6f` |
+| 2026-12-20 | protocol-D7-2026-12-20.md | `7e60f6d78427e21a89ebf56bbf4f713fbe14730f719b1d042b660b14b58d43d9` |
 
 ## Notes
 
@@ -35,3 +36,4 @@ anyone can then check it against the fingerprint recorded here.
 - protocol-D6-2026-12-18.md fixes the readings of a tape block name and how each is checked (tools/d6_blockname.py, SHA-256 5a916db2d9067290ca1135d4986fce8b997aad6a167ceca0ebb2723f96f74e6c) before any reading is computed.
 - protocol-PANEL-tops-2026-12-18.md fixes the scoring rules for a blind human panel (tools/panel_tops.py, SHA-256 ee14fa9c3bce22b1e18af7bf3b17a634fc282648f4472c14462cfbef20f5cac2) after two answers and before the remaining three.
 - unread-clipping-1988-09 is a newspaper page from September 1988, held privately and unread; it will be opened only after the answer is sealed.
+- protocol-D7-2026-12-20.md fixes a blind-rater test (tools/d7_deadends.py, SHA-256 d75704adf1f84a6cf2873c290231856856d3c10702e783ddfaa07993cfa124d8) before any rater runs.
