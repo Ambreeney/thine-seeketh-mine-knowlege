@@ -22,6 +22,7 @@ anyone can then check it against the fingerprint recorded here.
 | 2026-12-20 | unread-clipping-1988-09 | `ddab098df2502241a7e2e917b979ce24e57492c28c600f7701b4d59b70e1eb6f` |
 | 2026-12-20 | protocol-D7-2026-12-20.md | `7e60f6d78427e21a89ebf56bbf4f713fbe14730f719b1d042b660b14b58d43d9` |
 | 2026-12-21 | protocol-D8-2026-12-21.md | `06c52f2bf0c49ad00a51229429be029ae3474ba3eea417c48d421284d8e87319` |
+| 2026-12-21 | protocol-D9-design-2026-12-21.md | `5968538c5e945f4b9c4800005d594614493b76f8104e17de568f7e12bf5b9395` |
 
 ## Notes
 
@@ -39,3 +40,4 @@ anyone can then check it against the fingerprint recorded here.
 - unread-clipping-1988-09 is a newspaper page from September 1988, held privately and unread; it will be opened only after the answer is sealed.
 - protocol-D7-2026-12-20.md fixes a blind-rater test (tools/d7_deadends.py, SHA-256 d75704adf1f84a6cf2873c290231856856d3c10702e783ddfaa07993cfa124d8) before any rater runs.
 - protocol-D8-2026-12-21.md fixes a map test (tools/d8_map.py, SHA-256 326c3b26f1a4254a31f826842740b274c7ff51522d7250b248989fe23598f96b) before its confirmatory part is computed.
+- protocol-D9-design-2026-12-21.md is stage 1 of a decoy test (tools/d9_places.py, SHA-256 20dfade248a1bb5f1554c3519d200cc93b2cb6caf1d2c2beaad067ebcb57b6d2); stage 2 fixes the place list before any rater runs.
