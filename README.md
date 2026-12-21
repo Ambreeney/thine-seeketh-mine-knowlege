@@ -24,6 +24,7 @@ anyone can then check it against the fingerprint recorded here.
 | 2026-12-21 | protocol-D8-2026-12-21.md | `06c52f2bf0c49ad00a51229429be029ae3474ba3eea417c48d421284d8e87319` |
 | 2026-12-21 | protocol-D9-design-2026-12-21.md | `5968538c5e945f4b9c4800005d594614493b76f8104e17de568f7e12bf5b9395` |
 | 2026-12-21 | protocol-D9-places-2026-12-21.md | `ca586fe1cd96e9d1de633718e36e3a342757d00fc7deb45aa48e6f70debd5656` |
+| 2026-12-21 | protocol-D9b-design-2026-12-21.md | `8acf13a7dda78175bb4abe56e15a24a97d55bc9d6784634d4429a51a498db9ca` |
 
 ## Notes
 
@@ -43,3 +44,4 @@ anyone can then check it against the fingerprint recorded here.
 - protocol-D8-2026-12-21.md fixes a map test (tools/d8_map.py, SHA-256 326c3b26f1a4254a31f826842740b274c7ff51522d7250b248989fe23598f96b) before its confirmatory part is computed.
 - protocol-D9-design-2026-12-21.md is stage 1 of a decoy test (tools/d9_places.py, SHA-256 20dfade248a1bb5f1554c3519d200cc93b2cb6caf1d2c2beaad067ebcb57b6d2); stage 2 fixes the place list before any rater runs.
 - protocol-D9-places-2026-12-21.md is stage 2 of the decoy test: it fixes the place list (places.json SHA-256 b718b7196e2e978aeb750aaced92c3e55ca3594f9ee89fc483521903b6bc8aab) and the five rater prompts before any rater runs.
+- protocol-D9b-design-2026-12-21.md is stage 1 of a follow-up decoy test with word-matched decoys (tools/d9b_places.py, SHA-256 38b1e2942b6b7eeda527c16f935988b2742846636dc2c93efb8a0a70c6a8e9e5); stage 2 fixes the place list before any rater runs.
