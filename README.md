@@ -28,6 +28,7 @@ anyone can then check it against the fingerprint recorded here.
 | 2026-12-21 | protocol-D9b-places-2026-12-21.md | `fc24bb925c4b1abe07b4ced73281ee4c95fbdc4af7d9a21dc33d045943db9fcd` |
 | 2026-12-21 | protocol-D9c-design-2026-12-21.md | `46fbf6566f06e12b58ff903e2dab051138855b9a27c5370c595e1271d092fe13` |
 | 2026-12-21 | protocol-D10-2026-12-21.md | `aa6c908f91a8488e7c34a4b3f45862f85009000c40f7ef92d0c5e578945cdda4` |
+| 2026-12-21 | protocol-D9d-2026-12-21.md | `e8aae2cc023dbd6fdb65688dc1b7c342b595fee5c7c62e933ca0d5bb95cbef7b` |
 
 ## Notes
 
@@ -52,3 +53,4 @@ anyone can then check it against the fingerprint recorded here.
 - protocol-D9c-design-2026-12-21.md is stage 1 of a follow-up decoy test with decoys whose own names pair two text words (tools/d9c_places.py, SHA-256 da3404f800979e7b7907902e33da939a9fd199cd6bd7f0069b20c1d2c90ec537); stage 2 fixes the place list before any rater runs.
 - protocol-D10-2026-12-21.md fixes a count over Burke's General Armory 1884 (tools/d10_heraldry.py, SHA-256 97685e81ccd32dec6c98e55d2c139a99cd78fb0ee9f68be81bfb024eab76629a) before it is run.
 - Amendment to D10 (before any count was seen): the sealed code crashed on the file's front matter (surname() on a block not starting with a letter) before printing anything. Fix: surname() returns an empty name in that case; no counting rule changed; controls output identical. Amended tools/d10_heraldry.py SHA-256 f5303fcae8d792031eca334dbf19c701a7e431f314f705b04ecfb5bb497c1080.
+- protocol-D9d-2026-12-21.md fixes, in one stage, a decoy test with the decoys already collected for D9c and no word cap (tools/d9d_places.py, SHA-256 4f0a42d4595390ed5287442c553e94dc8afa19de63b1cfe29dc10372c7158539; places.json SHA-256 c34024ea9d2a2533fae3db9c308361c696e212f025b897304f3a968e9ae65d14), before any rater runs.
